@@ -1,0 +1,984 @@
+/* =========================
+   Reset
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   Colors
+========================= */
+
+:root {
+
+    --bg: #f7f8fc;
+
+    --card: #ffffff;
+
+    --text: #171923;
+
+    --text-light: #6b7280;
+
+    --primary: #6c63ff;
+
+    --primary-dark: #5148e5;
+
+    --border: #e5e7eb;
+
+    --shadow:
+        0 20px 60px
+        rgba(30, 35, 90, 0.12);
+
+}
+
+
+/* =========================
+   Body
+========================= */
+
+body {
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    background:
+        var(--bg);
+
+    color:
+        var(--text);
+
+    transition:
+        0.3s;
+
+}
+
+
+/* =========================
+   Header
+========================= */
+
+header {
+
+    width: 100%;
+
+    padding:
+        22px 8%;
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.8
+        );
+
+    backdrop-filter:
+        blur(15px);
+
+    border-bottom:
+        1px solid
+        var(--border);
+
+    position:
+        sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+}
+
+
+.logo {
+
+    font-size:
+        24px;
+
+    font-weight:
+        800;
+
+    color:
+        var(--primary);
+
+}
+
+
+#themeBtn {
+
+    width:
+        45px;
+
+    height:
+        45px;
+
+    border:
+        1px solid
+        var(--border);
+
+    background:
+        var(--card);
+
+    border-radius:
+        50%;
+
+    font-size:
+        20px;
+
+    cursor:
+        pointer;
+
+    transition:
+        0.3s;
+
+}
+
+
+#themeBtn:hover {
+
+    transform:
+        rotate(20deg)
+        scale(1.08);
+
+}
+
+
+/* =========================
+   Hero
+========================= */
+
+.hero {
+
+    min-height:
+        650px;
+
+    padding:
+        80px 8%;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        1fr 460px;
+
+    gap:
+        90px;
+
+    align-items:
+        center;
+
+}
+
+
+.tag {
+
+    color:
+        var(--primary);
+
+    font-size:
+        13px;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        2px;
+
+    margin-bottom:
+        18px;
+
+}
+
+
+.hero h1 {
+
+    font-size:
+        clamp(
+            48px,
+            6vw,
+            82px
+        );
+
+    line-height:
+        1.05;
+
+    margin-bottom:
+        25px;
+
+}
+
+
+.hero-description {
+
+    max-width:
+        580px;
+
+    color:
+        var(--text-light);
+
+    font-size:
+        19px;
+
+    line-height:
+        1.8;
+
+}
+
+
+.hero-badges {
+
+    display:
+        flex;
+
+    flex-wrap:
+        wrap;
+
+    gap:
+        12px;
+
+    margin-top:
+        30px;
+
+}
+
+
+.hero-badges span {
+
+    background:
+        var(--card);
+
+    border:
+        1px solid
+        var(--border);
+
+    padding:
+        12px 17px;
+
+    border-radius:
+        50px;
+
+    font-size:
+        14px;
+
+    box-shadow:
+        0 8px 25px
+        rgba(
+            30,
+            35,
+            90,
+            0.07
+        );
+
+}
+
+
+/* =========================
+   Gift Form
+========================= */
+
+.gift-form {
+
+    background:
+        var(--card);
+
+    padding:
+        38px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:
+        28px;
+
+    box-shadow:
+        var(--shadow);
+
+}
+
+
+.gift-form h2 {
+
+    font-size:
+        30px;
+
+    margin-bottom:
+        8px;
+
+}
+
+
+.gift-form > p {
+
+    color:
+        var(--text-light);
+
+    margin-bottom:
+        28px;
+
+}
+
+
+.gift-form label {
+
+    display:
+        block;
+
+    font-weight:
+        700;
+
+    margin:
+        17px 0 8px;
+
+}
+
+
+.gift-form select {
+
+    width:
+        100%;
+
+    height:
+        52px;
+
+    padding:
+        0 15px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:
+        13px;
+
+    background:
+        var(--bg);
+
+    color:
+        var(--text);
+
+    font-size:
+        15px;
+
+    outline:
+        none;
+
+    cursor:
+        pointer;
+
+    transition:
+        0.2s;
+
+}
+
+
+.gift-form select:focus {
+
+    border-color:
+        var(--primary);
+
+    box-shadow:
+        0 0 0 4px
+        rgba(
+            108,
+            99,
+            255,
+            0.12
+        );
+
+}
+
+
+#findBtn {
+
+    width:
+        100%;
+
+    height:
+        56px;
+
+    margin-top:
+        28px;
+
+    border:
+        none;
+
+    border-radius:
+        14px;
+
+    background:
+        var(--primary);
+
+    color:
+        white;
+
+    font-size:
+        16px;
+
+    font-weight:
+        800;
+
+    cursor:
+        pointer;
+
+    transition:
+        0.25s;
+
+}
+
+
+#findBtn:hover {
+
+    background:
+        var(--primary-dark);
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 15px 30px
+        rgba(
+            108,
+            99,
+            255,
+            0.3
+        );
+
+}
+
+
+/* =========================
+   Results
+========================= */
+
+.results {
+
+    display:
+        none;
+
+    padding:
+        90px 8%;
+
+}
+
+
+.results.active {
+
+    display:
+        block;
+
+    animation:
+        showResults
+        0.6s ease;
+
+}
+
+
+@keyframes showResults {
+
+    from {
+
+        opacity:
+            0;
+
+        transform:
+            translateY(30px);
+
+    }
+
+    to {
+
+        opacity:
+            1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+.results-header {
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        end;
+
+    margin-bottom:
+        35px;
+
+}
+
+
+.results-header h2 {
+
+    font-size:
+        45px;
+
+}
+
+
+#resultsInfo {
+
+    color:
+        var(--text-light);
+
+    font-weight:
+        700;
+
+}
+
+
+/* =========================
+   Gift Cards
+========================= */
+
+.gift-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            3,
+            1fr
+        );
+
+    gap:
+        25px;
+
+}
+
+
+.gift-card {
+
+    background:
+        var(--card);
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:
+        23px;
+
+    overflow:
+        hidden;
+
+    box-shadow:
+        0 12px 35px
+        rgba(
+            30,
+            35,
+            90,
+            0.08
+        );
+
+    transition:
+        0.3s;
+
+}
+
+
+.gift-card:hover {
+
+    transform:
+        translateY(-9px);
+
+    box-shadow:
+        0 20px 45px
+        rgba(
+            30,
+            35,
+            90,
+            0.15
+        );
+
+}
+
+
+.gift-image {
+
+    height:
+        190px;
+
+    display:
+        grid;
+
+    place-items:
+        center;
+
+    font-size:
+        80px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eeeaff,
+            #f8f7ff
+        );
+
+}
+
+
+.gift-content {
+
+    padding:
+        23px;
+
+}
+
+
+.gift-content h3 {
+
+    font-size:
+        22px;
+
+    margin-bottom:
+        12px;
+
+}
+
+
+.gift-content p {
+
+    color:
+        var(--text-light);
+
+    line-height:
+        1.6;
+
+    min-height:
+        75px;
+
+}
+
+
+.gift-bottom {
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+    margin-top:
+        22px;
+
+}
+
+
+.gift-price {
+
+    color:
+        var(--primary);
+
+    font-weight:
+        800;
+
+    font-size:
+        17px;
+
+}
+
+
+.favorite-btn {
+
+    width:
+        42px;
+
+    height:
+        42px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:
+        50%;
+
+    background:
+        var(--bg);
+
+    font-size:
+        20px;
+
+    cursor:
+        pointer;
+
+    transition:
+        0.2s;
+
+}
+
+
+.favorite-btn:hover {
+
+    transform:
+        scale(1.12);
+
+}
+
+
+/* =========================
+   More Button
+========================= */
+
+.more-btn {
+
+    display:
+        block;
+
+    margin:
+        40px auto 0;
+
+    padding:
+        15px 27px;
+
+    border:
+        2px solid
+        var(--primary);
+
+    border-radius:
+        14px;
+
+    background:
+        transparent;
+
+    color:
+        var(--primary);
+
+    font-weight:
+        800;
+
+    font-size:
+        15px;
+
+    cursor:
+        pointer;
+
+    transition:
+        0.25s;
+
+}
+
+
+.more-btn:hover {
+
+    background:
+        var(--primary);
+
+    color:
+        white;
+
+    transform:
+        translateY(-3px);
+
+}
+
+
+/* =========================
+   Dark Mode
+========================= */
+
+body.dark {
+
+    --bg:
+        #10111a;
+
+    --card:
+        #191b27;
+
+    --text:
+        #f5f5f7;
+
+    --text-light:
+        #a7a9b6;
+
+    --border:
+        #2a2d3d;
+
+    --shadow:
+        0 20px 60px
+        rgba(
+            0,
+            0,
+            0,
+            0.4
+        );
+
+}
+
+
+body.dark header {
+
+    background:
+        rgba(
+            16,
+            17,
+            26,
+            0.85
+        );
+
+}
+
+
+body.dark .gift-image {
+
+    background:
+        linear-gradient(
+            135deg,
+            #25213d,
+            #1b1c2b
+        );
+
+}
+
+
+/* =========================
+   Responsive
+========================= */
+
+@media (
+    max-width: 1000px
+) {
+
+    .hero {
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            50px;
+
+    }
+
+
+    .gift-form {
+
+        max-width:
+            600px;
+
+        width:
+            100%;
+
+    }
+
+
+    .gift-grid {
+
+        grid-template-columns:
+            repeat(
+                2,
+                1fr
+            );
+
+    }
+
+}
+
+
+@media (
+    max-width: 650px
+) {
+
+    header {
+
+        padding:
+            18px 6%;
+
+    }
+
+
+    .hero {
+
+        padding:
+            55px 6%;
+
+    }
+
+
+    .hero h1 {
+
+        font-size:
+            48px;
+
+    }
+
+
+    .hero-description {
+
+        font-size:
+            16px;
+
+    }
+
+
+    .gift-form {
+
+        padding:
+            25px 20px;
+
+    }
+
+
+    .results {
+
+        padding:
+            65px 6%;
+
+    }
+
+
+    .results-header {
+
+        align-items:
+            start;
+
+        flex-direction:
+            column;
+
+        gap:
+            15px;
+
+    }
+
+
+    .results-header h2 {
+
+        font-size:
+            37px;
+
+    }
+
+
+    .gift-grid {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+}

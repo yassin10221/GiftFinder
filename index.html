@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+<title>Giftly | Gift Finder</title>
+
+<link
+    rel="stylesheet"
+    href="style.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+
+    <div class="logo">
+
+        🎁 Giftly
+
+    </div>
+
+
+    <button
+        id="themeBtn"
+        aria-label="Change theme">
+
+        🌙
+
+    </button>
+
+</header>
+
+
+<!-- Main -->
+
+<main>
+
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+
+        <div class="hero-text">
+
+            <p class="tag">
+
+                SMART GIFT FINDER
+
+            </p>
+
+
+            <h1>
+
+                Find the perfect<br>
+                gift in seconds.
+
+            </h1>
+
+
+            <p class="hero-description">
+
+                Choose a few details about
+                the person, and Giftly will
+                suggest useful and creative
+                gift ideas.
+
+            </p>
+
+
+            <div class="hero-badges">
+
+                <span>
+
+                    🎁 Many ideas
+
+                </span>
+
+                <span>
+
+                    🔄 New ideas every time
+
+                </span>
+
+                <span>
+
+                    🇪🇬 Prices in EGP
+
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- Gift Form -->
+
+        <div class="gift-form">
+
+
+            <h2>
+
+                Find gift ideas ✨
+
+            </h2>
+
+
+            <p>
+
+                Tell us about the person.
+
+            </p>
+
+
+            <!-- Age -->
+
+            <label for="age">
+
+                Age
+
+            </label>
+
+
+            <select id="age">
+
+                <option value="">
+
+                    Select age
+
+                </option>
+
+
+                <option value="kids">
+
+                    Under 12
+
+                </option>
+
+
+                <option value="teen">
+
+                    13–17
+
+                </option>
+
+
+                <option value="young">
+
+                    18–30
+
+                </option>
+
+
+                <option value="adult">
+
+                    31–50
+
+                </option>
+
+
+                <option value="senior">
+
+                    50+
+
+                </option>
+
+            </select>
+
+
+            <!-- Occasion -->
+
+            <label for="occasion">
+
+                Occasion
+
+            </label>
+
+
+            <select id="occasion">
+
+                <option value="">
+
+                    Select occasion
+
+                </option>
+
+
+                <option value="birthday">
+
+                    Birthday
+
+                </option>
+
+
+                <option value="graduation">
+
+                    Graduation
+
+                </option>
+
+
+                <option value="holiday">
+
+                    Holiday
+
+                </option>
+
+
+                <option value="thankyou">
+
+                    Thank You
+
+                </option>
+
+
+                <option value="surprise">
+
+                    Just a Surprise
+
+                </option>
+
+            </select>
+
+
+            <!-- Interest -->
+
+            <label for="interest">
+
+                Interest
+
+            </label>
+
+
+            <select id="interest">
+
+                <option value="">
+
+                    Select interest
+
+                </option>
+
+
+                <option value="technology">
+
+                    Technology
+
+                </option>
+
+
+                <option value="sports">
+
+                    Sports
+
+                </option>
+
+
+                <option value="gaming">
+
+                    Gaming
+
+                </option>
+
+
+                <option value="fashion">
+
+                    Fashion
+
+                </option>
+
+
+                <option value="books">
+
+                    Books
+
+                </option>
+
+
+                <option value="art">
+
+                    Art
+
+                </option>
+
+
+                <option value="music">
+
+                    Music
+
+                </option>
+
+            </select>
+
+
+            <!-- Budget -->
+
+            <label for="budget">
+
+                Budget
+
+            </label>
+
+
+            <select id="budget">
+
+                <option value="">
+
+                    Select budget
+
+                </option>
+
+
+                <option value="low">
+
+                    Under 1,000 EGP
+
+                </option>
+
+
+                <option value="medium">
+
+                    1,000–3,000 EGP
+
+                </option>
+
+
+                <option value="high">
+
+                    3,000+ EGP
+
+                </option>
+
+            </select>
+
+
+            <button id="findBtn">
+
+                Find Gift Ideas 🎁
+
+            </button>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- Results -->
+
+    <section
+        class="results"
+        id="resultsSection">
+
+
+        <div class="results-header">
+
+
+            <div>
+
+
+                <p class="tag">
+
+                    PERSONALIZED FOR YOU
+
+                </p>
+
+
+                <h2>
+
+                    Gift ideas 🎁
+
+                </h2>
+
+
+            </div>
+
+
+            <p id="resultsInfo">
+
+            </p>
+
+
+        </div>
+
+
+        <div
+            class="gift-grid"
+            id="giftGrid">
+
+        </div>
+
+
+        <button
+            id="moreBtn"
+            class="more-btn">
+
+            Show New Ideas 🔄
+
+        </button>
+
+
+    </section>
+
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
